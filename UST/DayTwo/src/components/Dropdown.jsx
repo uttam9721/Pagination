@@ -11,7 +11,7 @@ const Dropdown = () => {
     { id: 5, name: "MongoDB", description: "A NoSQL document database." },
   ];
 
-  const selectedData = options.find(
+  const selectedData = options.filter(
     (option) => option.name === selected
   );
 
@@ -31,19 +31,22 @@ const Dropdown = () => {
         ))}
       </select>
 
-      {selectedData && (
-        <div className="rounded-xl border border-blue-200 bg-blue-50 p-4">
+      {selectedData.map((option) => (
+        <div
+          key={option.id}
+          className="rounded-xl border border-blue-200 bg-blue-50 p-4"
+        >
           <h2 className="text-lg font-bold text-blue-700">
-            {selectedData.name}
+            {option.name}
           </h2>
           <p className="mt-2 text-sm text-gray-700">
-            {selectedData.description}
+            {option.description}
           </p>
           <p className="mt-2 text-xs text-gray-500">
-            ID: {selectedData.id}
+            ID: {option.id}
           </p>
         </div>
-      )}
+      ))}
     </div>
   );
 };
