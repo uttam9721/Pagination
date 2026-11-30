@@ -3,7 +3,8 @@ import axios from 'axios'
 const Product = () => {
     const [product,setProduct]=useState([])
     const [search,setSearch]=useState("")
-    const [category,setCategory]=useState("")
+    const [category,setCategory]=useState("All")
+    const [rating,setRating]=useState("All")
     // console.log(product)
 
 
@@ -50,6 +51,13 @@ const Product = () => {
             <option value="beauty">beauty</option>
             <option value="groceries">groceries</option>
             <option value="furniture">furniture</option>
+        </select>
+    </div>
+    <div>
+        <select value={rating} onChange={(e)=>setRating(e.target.value)} name="" id="">
+            <option value="All">Select</option>
+            <option value="">A-Z</option>
+            <option value="">Z-A</option>
         </select>
     </div>
    </div>
