@@ -8,6 +8,7 @@ const App = () => {
     <div>
       <h1>{val}</h1>
       <button onClick={()=>setVal(val+1)}>Increment</button>
+      <button onClick={()=>setVal(val+1)}>Increment</button>
     </div>
   )
 }
