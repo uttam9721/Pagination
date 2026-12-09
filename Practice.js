@@ -1,0 +1,21 @@
+// let str= "He llo";
+// let result =""
+// for (let i = 0; i < str.length; i++) {
+//     if(str[i]!==" "){
+//         result+=str[i];
+
+//     }
+// }
+// console.log(result)
+
+
+// let str="JavaScript";
+// let count=0;
+// for(let i=0;i<str.length;i++){
+//     if(str[i]==="a"||str[i]==="b"||str[i]==="c"||str[i]==="d"||str[i]==="e"){
+//         count++;
+//     }
+// }
+// console.log(count);
+
+
