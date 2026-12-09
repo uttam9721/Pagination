@@ -20,11 +20,26 @@
 
 
 
-let str="JavaScript";
-let count=0;
+// let str="JavaScript";
+// let count=0;
+// for(let i=0;i<str.length;i++){
+//     if(str[i]!=="a"&&str[i]!=="b"&&str[i]!=="c"&&str[i]!=="d"&&str[i]!=="e"){
+//         count++;
+//     }
+// }
+// console.log(count);
+
+
+let str="aabbcc";
+let result="";
+let count=1;
 for(let i=0;i<str.length;i++){
-    if(str[i]!=="a"&&str[i]!=="b"&&str[i]!=="c"&&str[i]!=="d"&&str[i]!=="e"){
+    if(str[i]===str[i+1]){
         count++;
+    }else{
+        result+=str[i]+count;
+        count=1;
     }
+
 }
-console.log(count);
+console.log(result);
